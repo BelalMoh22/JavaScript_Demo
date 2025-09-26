@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    height: 70px;
+    background-color: #777;
+    padding: 10px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-content .brand {
+    font-size: 32px;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    width: fit-content;
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    margin: 5px 10px;
+}
+/*=====================Form====================*/
+.section-form {
+    width: 45%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: #777;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.section-form h2 { 
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.section-form input {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+nav ul#user_info {
+    display: none;
+}
+
+p .link-login {
+    margin-left: 10px;
+    color: white;
+}
+
+.favourite {
+    cursor: pointer;
+    display: block;
+    width: 20px;
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+nav ul#user_info li i {
+    cursor: pointer;
+    font-size: 25px;
+    color: white;
+}
+
+nav ul#user_info li {
+    margin:10px 10px;
+}
+
+nav ul#user_info .shopping-cart {
+    position: relative;
+    margin-top:15px;
+}
+
+nav ul#user_info #cart_count {
+    position: absolute;
+    top: -20px;
+    right: 0px;
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+    text-align: center;
+    display: none;
+}
+
+.carts-products {
+    position: absolute;
+    top: 45px;
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #777;
+    transform: translate(-40px , 0);
+    background-color: red;
+    z-index: 2;
+    text-align: center;
+    display: none;
+}
+
+.carts-products a {
+    display: block;
+    margin: 5px auto;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}

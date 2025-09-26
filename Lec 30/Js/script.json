@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Belal",
+        "age": "28",
+        "city": "Alex"
+    },
+    {
+        "name": "Ahmed",
+        "age": "23",
+        "city": "Cairo"
+    },
+    {
+        "name": "Mohamed",
+        "age": "32",
+        "city": "Giza"
+    }
+]

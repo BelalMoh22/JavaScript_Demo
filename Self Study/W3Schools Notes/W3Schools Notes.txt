@@ -1,0 +1,37 @@
+Note  From W3Schools : 
+-document.write after an HTML DOCUMENT will delete the previous content and replace it with the new content.
+
+-window.print(): it is used to print the page.
+
+-JavaScript keywords are reserved words. Reserved words cannot be used as names for variables.
+
+-The JavaScript syntax defines two types of values:
+Fixed values are called Literals.
+Variable values are called Variables.
+
+-You cannot re-declare a variable declared with let or const.
+
+-If you put a number in quotes, the rest of the numbers will be treated as strings, and concatenated.
+
+-Using the underscore is not very common in JavaScript, but a convention among professional programmers is to use it as an alias for "private (hidden)" variables.
+
+-JavaScript const variables must be assigned a value when they are declared and cannot be undefined.
+
+- typeof : it is used to get the type of a variable.
+- instanceof : it is used to check if an object is an instance of a class. \
+
+- Expression in JavaScript is a combination of operators(symbols) and operands(values, variables, and functions).
+
+- function without brackets refers to the function object, and function() refers to the function result.
+
+-In JavaScript, function parameters and arguments are distinct concepts:
+
+Parameters are the names listed in the function definition.
+Parameters are the names of the values that will be passed.
+
+Arguments are the values passed to the function when it is invoked or called.
+Arguments are the values received by the function.
+
+-An Object is a variable that can hold many variables.
+Objects are collections of key-value pairs, where each key (known as property names) has a value.
+
